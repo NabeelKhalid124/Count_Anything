@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Model weights & checkpoints
+weights/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Videos & outputs
+*.mp4
+*.ts
+*.avi
+*.mkv
+outputs/
+runs/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Logs
+*.log
